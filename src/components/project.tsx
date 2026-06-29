@@ -5,7 +5,6 @@ import {
   FaHtml5,
   FaCss3Alt,
   FaJsSquare,
-  FaBootstrap,
   FaPython,
   FaGithub,
   FaExternalLinkAlt,
@@ -14,7 +13,7 @@ import {
   FaReact,
   FaDatabase,
 } from 'react-icons/fa'
-import { SiTailwindcss, SiFigma } from 'react-icons/si'
+import { SiTailwindcss, SiFigma, SiExpress, SiSupabase, SiReact } from 'react-icons/si'
 import Image from 'next/image'
 
 interface Project {
@@ -95,12 +94,12 @@ export function Projects() {
     },
      {
       id: 6,
-      title: 'Trash Management System',
-      description: '',
-      image: '/api/placeholder/400/250',
+      title: 'Silent Voice',
+      description: 'Silent Voice is an AI-powered platform that translates speech into sign language and gestures into text or speech to enable accessible communication.',
+      image: '/SILENTTTTTTTTTT.jpg',
       category: 'project',
-      technologies: [],
-      github: 'https://github.com',
+      technologies: ['Next.js',  'Ai-Hand landmarks', 'Tailwind', 'Supabase', 'Express'],
+      github: 'https://github.com/ghita-bot/silent-voice',
       live: 'https://example.com',
     },
   ]
@@ -114,6 +113,9 @@ export function Projects() {
     { name: 'Python', icon: <FaPython />, color: 'from-indigo-500 to-purple-600' },
     { name: 'Figma', icon: <SiFigma />, color: 'from-red-600 to-purple-800 ' },
     { name: 'React', icon: <FaReact />, color: 'from-blue-600 to black' },
+    { name: 'Express', icon: <SiExpress />, color: 'from-yellow-400 to-orange-600' },
+    { name: 'Supabase', icon: <SiSupabase />, color: 'from-green-500 to-black-600' },
+    { name: 'React Native', icon: <SiReact />, color: 'from-cyan-400 to-blue-500' },
   ]
 
   const getFilteredContent = () => {
